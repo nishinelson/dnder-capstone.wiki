@@ -66,6 +66,38 @@ POST /DM
 * POST /PC/:id/edit
   * updates a user's PC card
 
+## /DM
+*POST /DM
+  * updates the PC table with the user's PC info.
+
+## /DM/:id
+* GET /DM/:id
+  * returns a users DM card info
+* DELETE /DM/:id
+  * deletes a user's owned DM card
+
+## /DM/:id/edit
+* POST /DM/:id/edit
+  * updates a user's DM card
+
+## /Search/:location
+* GET /Search/:location
+  * return all user's PC or DM cards based on location
+
+## /Search/:remote
+* GET /Search/:remote
+  * return all users PC or DM cards with remote type.
+
+## /Swipe/:userId/:otherId/:direction
+* POST /Swipe/:userId/:otherId/:direction
+  * depending on the direction a user will add the selected user to their matches table and if the selected user also swipes right then they will be added to a party chat together.
+
+## /Chat/:id
+* POST /Chat/:id
+  * users can live chat with other users they've matched with.
+*DELETE /Chat/:id
+  * users can leave party chats
+
 
 
 
