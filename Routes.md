@@ -17,14 +17,20 @@
 ## /PC
 *GET /PC
   * returns a PC form for the user to add to their profile.
-*POST /PC
-  * updates the PC table with the user's PC info.
+
+## /PC/:id/edit
+*GET /PC/:id/edit
+  * allows users to edit their PC cards
 
 ## /DM
 *GET /DM
   * returns a DM form for the user to add to their profile.
 POST /DM 
   * updates the DM table with the user's DM info.
+
+## /DM/:id/edit
+* GET /DM/:id/edit
+  * allows users to edit their DM cards.
 
 
 ## /SEARCH
@@ -46,10 +52,20 @@ POST /DM
 * POST /Profile
   * allows user to edit their info.
 
+## /PC
+*POST /PC
+  * updates the PC table with the user's PC info.
+
 ## /PC/:id
 * GET /PC/:id
-  * returns a users PC card
-  * returns a selected user's PC card
+  * returns a users PC card info
+* DELETE /PC/:id
+  * deletes a user's owned PC card
+
+## /PC/:id/edit
+* POST /PC/:id/edit
+  * updates a user's PC card
+
 
 
 
