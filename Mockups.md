@@ -4,12 +4,12 @@
 
 ***
 
-# Swipe/Search page:
+# Swipe/Search page mockup:
 
 ![swipe-search-mockup](https://user-images.githubusercontent.com/73559203/117050360-1cb61b80-acca-11eb-8aa4-a3e7eb91297c.png)
 
 ***
 
-# User info page:
+# User info page mockup:
 
 ![user-info-mockup](https://user-images.githubusercontent.com/73559203/117050447-335c7280-acca-11eb-97a3-35193b3bf15a.png)
